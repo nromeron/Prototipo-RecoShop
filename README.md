@@ -665,4 +665,4 @@ Maestría en Ingeniería de Sistemas y Computación, Universidad Nacional de
 Colombia (2026). Taxonomías de referencia: OWASP Machine Learning Security
 Top 10 y MITRE ATLAS v5.4.0.
 
-**Autor:** [@nromeron](https://github.com/nromeron)
+**Autor:** [@nromeron](https://github.com/nromeron) | Nicolás Romero Niño
